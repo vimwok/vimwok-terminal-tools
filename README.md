@@ -1,6 +1,6 @@
-# Terminal tools
+# vimwok-terminal-tools
 
-Native terminal windows and tasks with per-project reuse. The floating terminal uses the modal layout from nvim-editor-core.
+Native terminal windows and tasks with per-project reuse. The floating terminal uses the modal layout from vimwok-editor-core.
 
 ```lua
 require("nvim_terminal_tools").setup()
